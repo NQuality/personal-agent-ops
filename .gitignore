@@ -1,0 +1,25 @@
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# 临时与备份文件
+*.tmp
+*.bak
+*.orig
+*.log
+
+# Python（封面图生成脚本等本地工具）
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本地 git 元数据不应作为内容分发（由仓库自身管理）
+# 注意：.git/ 由 Git 管理，无需在此列出
